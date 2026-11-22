@@ -55,6 +55,25 @@ const PATHS: Record<string, ReactNode> = {
     </>
   ),
   back: <path d="M15 5 8 12l7 7" />,
+  upload: (
+    <>
+      <path d="M12 15V4M7.5 8.5 12 4l4.5 4.5" />
+      <path d="M4 14.5V18a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3.5" />
+    </>
+  ),
+  video: (
+    <>
+      <rect x="2.5" y="6" width="13.5" height="12" rx="2.5" />
+      <path d="m16 10.5 5.5-3v9l-5.5-3" />
+    </>
+  ),
+  photo: (
+    <>
+      <rect x="3" y="4.5" width="18" height="15" rx="2.5" />
+      <circle cx="9" cy="10" r="1.8" />
+      <path d="m21 16-5-5-9 8.5" />
+    </>
+  ),
   alert: (
     <>
       <path d="M12 3.5 2.5 20h19z" />

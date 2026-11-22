@@ -20,6 +20,7 @@ const sections = [
   ["6. Cookies", "Unsere Website kann technisch notwendige Cookies oder vergleichbare Technologien verwenden. Nicht notwendige Cookies und Zugriffe auf Informationen im Endgerät setzen wir nur mit der erforderlichen Einwilligung ein. Sie können Ihren Browser so einstellen, dass Cookies nur im Einzelfall erlaubt oder beim Schließen gelöscht werden."],
   ["7. Google Maps", "Soweit Google Maps eingebunden wird, können beim Aufruf des Kartenbereichs Daten, insbesondere die IP-Adresse, an Google Ireland Limited übertragen werden. Die Einbindung erfolgt nur mit der erforderlichen Einwilligung beziehungsweise auf Grundlage eines berechtigten Interesses an der Darstellung von Veranstaltungsorten. Weitere Informationen finden Sie in der Datenschutzerklärung von Google unter https://policies.google.com/privacy?hl=de."],
   ["8. Kontakt und Ticketanfragen", "Wenn Sie uns per E-Mail oder über die Kontaktseite erreichen, verarbeiten wir die mitgeteilten Daten zur Bearbeitung der Anfrage. Für Ticketkäufe oder externe Zahlungs- und Ticketanbieter gelten zusätzlich deren Datenschutzbestimmungen. Die Daten werden gelöscht, sobald sie für den Zweck nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen."],
+  ["9. Foto- und Video-Uploads nach Events", "Auf unseren Upload-Seiten (zum Beispiel /session012/upload) können Gäste ohne Konto Fotos und Videos von unseren Events hochladen. Wir speichern die Dateien, den Zeitpunkt des Uploads und, falls angegeben, den Instagram-Namen. Die Dateien liegen in Google Drive (Google Workspace) und sind nur für unser Team sichtbar. Wir nutzen sie, um Inhalte auf unseren Kanälen zu zeigen und die Gewinner von Upload-Aktionen zu ermitteln. Rechtsgrundlage ist Ihre Einwilligung durch das Hochladen (Art. 6 Abs. 1 lit. a DSGVO). Sie können sie jederzeit per E-Mail an info@foreverstudios.xyz widerrufen, dann löschen wir die Dateien. Bitte laden Sie nur Aufnahmen hoch, an denen Sie die Rechte haben und mit denen die gezeigten Personen einverstanden sind."],
 ];
 
 export default function DatenschutzPage() {
@@ -30,7 +31,7 @@ export default function DatenschutzPage() {
         <h1 className="mb-8 font-display text-[clamp(2.5rem,7vw,4rem)] leading-none uppercase"><KpoText text="Datenschutzerklärung" /></h1>
         <div className="space-y-10 text-sm leading-relaxed text-muted">
           {sections.map(([title, content]) => <section key={title}><h2 className="mb-3 text-base font-semibold text-ink">{title}</h2><p>{content}</p></section>)}
-          <p className="text-xs text-muted">Stand: März 2026. Weitere Hinweise: <Link href="/impressum" className="text-ink underline underline-offset-2">Impressum</Link> · <Link href="/kontakt" className="text-ink underline underline-offset-2">Kontakt</Link>.</p>
+          <p className="text-xs text-muted">Stand: November 2026. Weitere Hinweise: <Link href="/impressum" className="text-ink underline underline-offset-2">Impressum</Link> · <Link href="/kontakt" className="text-ink underline underline-offset-2">Kontakt</Link>.</p>
         </div>
       </main>
       <Footer />

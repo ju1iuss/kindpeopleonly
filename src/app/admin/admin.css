@@ -83,6 +83,16 @@
   gap: 2px;
 }
 
+.adm-nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.adm-nav-group + .adm-nav-group {
+  margin-top: 16px;
+}
+
 .adm-nav-label {
   font-size: 11px;
   font-weight: 600;
@@ -1082,8 +1092,13 @@ details.lines[open] summary .chev {
     display: none;
   }
 
-  .adm-nav {
+  .adm-nav,
+  .adm-nav-group {
     flex-direction: row;
+  }
+
+  .adm-nav-group + .adm-nav-group {
+    margin-top: 0;
   }
 
   .adm-nav a {
@@ -1142,5 +1157,109 @@ details.lines[open] summary .chev {
 
   .hbar-row {
     grid-template-columns: 92px minmax(0, 1fr) auto;
+  }
+}
+
+/* Gäste-Uploads */
+.up-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.up-tile {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 5;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--a-surface-2);
+  color: var(--a-faint);
+}
+
+.up-tile > svg {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 28px;
+  height: 28px;
+}
+
+.up-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.up-tile:hover img {
+  transform: scale(1.03);
+}
+
+.up-tile .up-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(10, 10, 10, 0.7);
+  color: var(--a-text);
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.up-tile .up-meta {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 24px 10px 8px;
+  background: linear-gradient(to top, rgba(10, 10, 10, 0.85), transparent);
+  color: var(--a-text);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.up-meta b {
+  display: block;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.up-meta span {
+  color: var(--a-muted);
+}
+
+.up-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--a-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.up-link:hover {
+  color: var(--a-text);
+}
+
+.up-link svg {
+  width: 14px;
+  height: 14px;
+}
+
+@media (max-width: 820px) {
+  .up-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .up-tile .up-meta {
+    display: none;
   }
 }
