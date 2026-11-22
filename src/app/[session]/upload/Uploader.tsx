@@ -211,13 +211,6 @@ export function Uploader({ session }: { session: string }) {
         </button>
       )}
 
-      <p className="mt-3 text-center text-[12px] font-light leading-[1.5] text-[#757575]">
-        by uploading you allow us to share your photos and videos on our channels.{" "}
-        <a href="/datenschutz" className="underline underline-offset-2">
-          privacy
-        </a>
-      </p>
-
       {items.length > 0 && (
         <ul className="mt-6 border-t border-line">
           {items.map((i) => (

@@ -57,7 +57,17 @@ export default async function UploadPage({ params }: Props) {
         )}
       </header>
 
-      {isOpen(s) && <Uploader session={s.slug} />}
+      {isOpen(s) && (
+        <>
+          <Uploader session={s.slug} />
+          <footer className="mt-12 text-center text-[12px] font-light leading-[1.5] text-[#757575]">
+            by uploading you allow us to share your photos and videos on our channels.{" "}
+            <a href="/datenschutz" className="whitespace-nowrap text-muted" style={{ textDecoration: "underline", textUnderlineOffset: 3 }}>
+              privacy terms
+            </a>
+          </footer>
+        </>
+      )}
     </main>
   );
 }

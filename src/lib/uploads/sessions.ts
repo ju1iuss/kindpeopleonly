@@ -21,7 +21,7 @@ export const DRIVE_ID = "0AL1vbriIzdT1Uk9PVA";
 export const UPLOAD_SESSIONS: UploadSession[] = [
   {
     slug: "session012",
-    title: "2026 Closing",
+    title: "2026",
     place: "DOM",
     date: "2026-11-21",
     closes: "2026-12-21",
