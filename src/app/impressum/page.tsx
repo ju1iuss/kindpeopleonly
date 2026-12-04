@@ -33,7 +33,7 @@ export default function ImpressumPage() {
           </section>
           <section>
             <h2 className="mb-3 text-base font-semibold text-ink">Redaktionell verantwortlich</h2>
-            <address className="not-italic text-ink"><p>Kindpeopleonly GmbH i.G.</p><p>Kanalweg 46</p><p>76149 Karlsruhe</p></address>
+            <address className="not-italic text-ink"><p>Aaron Martin foreverproject</p><p>Kanalweg 46</p><p>76149 Karlsruhe</p></address>
           </section>
           <section>
             <h2 className="mb-3 text-base font-semibold text-ink">Verbraucherstreitbeilegung</h2>
